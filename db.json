@@ -1,3 +1,9 @@
 {
-    "api": "json-server --watch db.json --port 3000"
+    "members": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "john.doe@example.com"
+        }
+    ]
 }
