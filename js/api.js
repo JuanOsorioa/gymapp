@@ -40,7 +40,7 @@ export async function deleteMember(id){
                 method: "DELETE",
             }
         )
-        if(!res.ok) return null
+        if(!res.ok) return console.log("ERROR: No se pudo eliminar el usuario")
     } catch (error) {
         console.log("ERROR: No se pudo eliminar el usuario")
     }
